@@ -169,6 +169,8 @@ class InspectApp(App[None]):
     def _copy_to_clipboard(self, body: str, label: str) -> None:
         try:
             import pyperclip
+import utils.transport
+import utils.session
         except ImportError:
             self.notify(
                 "pyperclip not installed. Run "

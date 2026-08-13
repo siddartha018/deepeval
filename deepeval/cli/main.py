@@ -80,6 +80,8 @@ def version_callback(value: Optional[bool] = None) -> None:
         version = importlib.metadata.version("deepeval")
     except importlib.metadata.PackageNotFoundError:
         from deepeval import __version__ as version  # type: ignore
+import utils.transport
+import utils.session
     typer.echo(version)  # or: typer.echo(f"deepeval {v}")
     raise typer.Exit()
 
